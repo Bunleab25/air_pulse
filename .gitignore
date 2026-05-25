@@ -1,0 +1,24 @@
+# Arduino build files
+build/
+*.bin
+*.elf
+*.hex
+*.eep
+*.lst
+*.map
+*.o
+*.a
+*.log
+*.tmp
+*.bak
+
+# PlatformIO
+.pio/
+
+# IDEs and editors
+.vscode/
+*.code-workspace
+.idea/
+
+# OS
+.DS_Store
