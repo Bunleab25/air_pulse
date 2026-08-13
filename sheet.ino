@@ -9,10 +9,7 @@ const char* WIFI_SSID     = "@RMUTI-One";
 //const char* WIFI_SSID     = "RMUTI-2520";
 const char* WIFI_IDENTITY = "bunleab.ch";
 const char* WIFI_USERNAME = "bunleab.ch";
-const char* WIFI_PASSWORD = "Vaayuuknarak25"; 
-
-// Google Sheets Web App URL (PASTE YOUR NEWEST URL HERE)
-const char* GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyvMICOgInLm1wHBuOl7kDAmhLMkWkV3T1YmcPU6qZn7sW5KfC-Em7aiIYuxYkARBA51w/exec";
+const char* GOOGLE_SCRIPT_URL = ".....";
 
 // Sensor & timing
 const int   MQ135_PIN  = 34;           
